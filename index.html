@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Say the word on beat</title>
+  <link rel="shortcut icon" href="./images/speaker.webp" type="image/x-icon">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section id="game-select-section">
+    <h2>Choisir une partie</h2>
+    <select id="game-select">
+      <option value="1" selected>1</option>
+      <option value="2" selected>2</option>
+    </select> 
+  </section>
+  
+  <section id="level-section"></section>
+  
+  <section id="images-section">
+    <img src="./images/exclamation-mark.webp" class="images-section__around-icon" alt="Exclamation mark" id="exclamation-mark-icon">
+    <img src="./images/speaker.webp" class="images-section__around-icon" alt="Speaker" id="speaker-icon">
+    <img src="./images/lightbulb.webp" class="images-section__around-icon" alt="Lightbulb" id="lightbulb-icon">
+    <img src="./images/lightnings.webp" class="images-section__around-icon" alt="Lightnongs" id="lightnings-icon">
+
+    <div class="images">
+      <div class="images-row">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <div class="images-row">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+  
+  <button id="play-btn">Jouer</button>
+  
+  <!-- Bouton de test pour récupérer le timing à partir duquel démarrer l'animation des images -->
+  <!-- <button id="get-timing-to-start">Afficher le timing dans la console</button> -->
+  
+  <!-- Bouton de test pour sélectioner chaque image l'une après l'autre -->
+  <!-- <button id="next-img-is-active-btn">Rendre active l'image suivante</button> -->  
+  <script src="./script.js"></script>
+</body>
+</html>
